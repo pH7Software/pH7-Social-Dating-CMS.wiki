@@ -1,0 +1,2 @@
+As the chat in pH7CMS is an external service, it can't suit to everybody.
+You can change the chat by installing another chat on your host (e.g., PHPFreeChat) and then integrate the new one in the API section, Admin Panel -> Settings -> API
