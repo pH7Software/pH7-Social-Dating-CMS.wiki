@@ -1,0 +1,1 @@
+To change the promo text and headings on the homepage of your website, please go to your **Admin Panel** (generally mysite.com/admin123) -> **Meta Tags/Homepage Texts** -> then you can edit them on the following fields **Headline** / **Slogan** / **SEO text**
