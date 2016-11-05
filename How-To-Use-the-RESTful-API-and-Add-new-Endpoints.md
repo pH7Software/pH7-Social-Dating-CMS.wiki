@@ -1,6 +1,6 @@
 ## Basic Info to Start
 
-* [https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data](PHP class helps to retrieve the data from the API (natively integrated to pH7CMS)
+* (https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data)[PHP class helps to retrieve the data from the API natively integrated to pH7CMS]
 
 * If you need to use the API with Java, Swift, Objective-C, please have a look to the [PHP class](https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data/blob/master/PH7CMS.class.php) to know how it works and adapt it to another language.
 
