@@ -11,5 +11,4 @@
 
 ## Add new Endpoints
 
-
-
+* You can add new endpoints in by adding new methods into the [User Controller](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/api/controllers/UserController.php) of the "api" module.
