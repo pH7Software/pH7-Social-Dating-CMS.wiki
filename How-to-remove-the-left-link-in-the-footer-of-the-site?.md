@@ -1,6 +1,6 @@
 If you paid a valid license key for pH7CMS (available at http://ph7cms.com/pro) and added it in Admin Panel -> Settings -> License, you will be able to remove the randon left link located in the footer.
 
-To do so, please edit `templates/themes/base/tpl/layout.tpl`, and remove `{{ $design->smartLink() }}` (https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/templates/themes/base/tpl/layout.tpl#L164)
+To do so, please edit `templates/themes/base/tpl/layout.tpl`, and remove `{{ $design->smartLink() }}` (https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/templates/themes/base/tpl/layout.tpl#L163)
 
 That's all! :smiley:
 
