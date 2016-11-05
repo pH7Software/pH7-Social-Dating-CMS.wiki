@@ -12,3 +12,17 @@
 ## Add new Endpoints
 
 * You can add new endpoints in by adding new methods into the [User Controller](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/api/controllers/UserController.php) of the "api" module.
+
+
+## How to Call an API endpoint
+* You can call a method easily like the following for retrieving the data of a specific user ([user method](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/62f5038ba0c1f01198bac54f383a9bb13b5faab9/_protected/app/system/modules/api/controllers/UserController.php#L132))
+
+
+`GET http://YOUR-SITE.com/api/user/user/<ID_NUMBER>`
+
+Replace "YOUR-SITE.com" by your URL and "<ID_NUMBER>" by the ID of the User.
+
+
+Finally, don't forget to add the GET API key `private_api_key` and the website's URL `url` parameters.
+
+Depending of the API request called, it can be GET or POST
