@@ -22,11 +22,11 @@
 
 `GET http://YOUR-SITE.com/api/user/user/<ID_NUMBER>`
 
-Replace "YOUR-SITE.com" by your URL and "<ID_NUMBER>" by the ID of the User.
+Replace "YOUR-SITE.com" by your URL and "`<ID_NUMBER>`" by the ID of the User.
 
 
 Finally, don't forget to send the following GET/POST API parameters
    * `private_api_key` parameter with your api key as the value <sub>(you api key can be found in your *~/_protected/app/configs/config.ini* file)</sub>
-   * `url` parameter with **ph7cms.com** as the value
+   * `url` parameter with [`ph7cms.com`](https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data/blob/fa63246cebaf5d6345fb2b1346f223478c1a9c29/PH7CMS.class.php#L46) as the value
 
 *Depending of the API request called, it can be GET or POST*
