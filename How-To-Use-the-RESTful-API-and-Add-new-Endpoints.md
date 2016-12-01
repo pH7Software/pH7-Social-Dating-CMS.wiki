@@ -25,6 +25,8 @@
 Replace "YOUR-SITE.com" by your URL and "<ID_NUMBER>" by the ID of the User.
 
 
-Finally, don't forget to add the GET API key `private_api_key` parameter `url` parameter with **ph7cms.com** as the value.
+Finally, don't forget to send the following GET/POST API parameters
+   * `private_api_key` parameter with your api key as the value <sub>(you api key can be found in your *~/_protected/app/configs/config.ini* file)</sub>
+   * `url` parameter with **ph7cms.com** as the value
 
-Depending of the API request called, it can be GET or POST
+*Depending of the API request called, it can be GET or POST*
