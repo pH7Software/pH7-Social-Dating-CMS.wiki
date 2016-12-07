@@ -30,3 +30,8 @@ Finally, don't forget to send the following GET/POST API parameters
    * `url` parameter with [`ph7cms.com`](https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data/blob/fa63246cebaf5d6345fb2b1346f223478c1a9c29/PH7CMS.class.php#L46) as the value
 
 *Depending of the API request called, it can be GET or POST*
+
+
+## Useful Dev Software
+
+* [Postman](https://www.getpostman.com/)
