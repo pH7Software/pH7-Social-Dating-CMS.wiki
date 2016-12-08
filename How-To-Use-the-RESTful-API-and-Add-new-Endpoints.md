@@ -20,7 +20,7 @@
 * You can call a method easily like the following for retrieving the data of a specific user ([user method](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/62f5038ba0c1f01198bac54f383a9bb13b5faab9/_protected/app/system/modules/api/controllers/UserController.php#L132))
 
 
-`GET http://YOUR-SITE.com/api/user/user/<ID_NUMBER>`
+`GET http://YOUR-SITE.com/api/user/user/<ID_NUMBER>/`
 
 Replace "YOUR-SITE.com" by your URL and "`<ID_NUMBER>`" by the ID of the User.
 
