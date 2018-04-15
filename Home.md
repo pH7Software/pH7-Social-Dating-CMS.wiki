@@ -7,3 +7,10 @@ So, you may be interested to visit the two other wiki sources:
 
   1. [pH7CMS Doc](http://ph7cms.com/doc/)
   2. [Support HiZup Doc](http://clients.hizup.com/knowledgebase.php)
+  3. If you have a question or an issue, [open a new issue](https://github.com/pH7Software/pH7-Social-Dating-CMS/issues/new)
+
+---
+
+#### Psst! Don't forget to *Star* the project 🌟!
+
+![Star pH7 Social Dating CMS project!](https://user-images.githubusercontent.com/1325411/34179496-6ddd8e1a-e50b-11e7-9ce9-119d3f9d2aed.png)
