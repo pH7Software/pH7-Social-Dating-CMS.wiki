@@ -6,3 +6,6 @@ You can change the image by replacing the existing one in [templates/system/modu
 Then, you will have to [clear the static cache](https://ph7cms.com/doc/en/how-to-clear-caches) from the admin panel (Admin Panel, -> Tool -> Caches -> Caches Manager). 
 
 Finally, you might also have to clear your browser's cache if it still caches the previous image.
+
+
+Done! :smiley: 
