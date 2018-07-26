@@ -9,3 +9,6 @@ Finally, you might also have to clear your browser's cache if it still caches th
 
 
 Done! :smiley: 
+
+
+![change-image-on-not-found-page](https://user-images.githubusercontent.com/1325411/43293399-614cde40-913a-11e8-98b7-8cf41fab087b.png)
