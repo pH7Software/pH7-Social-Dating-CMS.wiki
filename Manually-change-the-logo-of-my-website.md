@@ -1,6 +1,6 @@
 # Manually change the logo of my website
 
-When the auto image resizing doesn't fit with your logo or if for some other reason, you want to manually upload the logo for your website,
+When the auto image resizing doesn't fit with your logo (*when uploading it through Admin -> Setting -> Logo*) or if for some other reason, you want to manually upload the logo for your website,
 
 You can do so, by replacing `logo.png` file to yours in `templates/themes/base/img/logo.png` (if you use another template than `base` one, please change the path to the correct template you are currently using. ie `templates/themes/zendate/img/logo.png` for the `zendate` template).
 
