@@ -1,0 +1,9 @@
+1. To redirect your website automatically, please uncommenting these lines https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/.htaccess#L664-L665
+Uncomment means to remove the hash `#` ([number sign](https://en.wikipedia.org/wiki/Number_sign)), which starts the line.
+So, L 664 to L665 should look like:
+```
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+```
+
+2. Go to your admin panel and [clear all caches](https://ph7cms.com/doc/en/how-to-clear-caches) (Admin -> Tool -> Caches -> Caches Manager). To make sure all assets are OK with the new URL.
