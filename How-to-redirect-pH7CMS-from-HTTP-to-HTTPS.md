@@ -1,5 +1,6 @@
-1. To redirect your website automatically, please uncommenting these lines https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/.htaccess#L664-L665
-Uncomment means to remove the hash `#` ([number sign](https://en.wikipedia.org/wiki/Number_sign)), which starts the line.
+1. To redirect your website automatically to https, please uncomment these tow lines https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/.htaccess#L664-L665
+
+NOTE: Uncomment means to remove the hash `#` ([number sign](https://en.wikipedia.org/wiki/Number_sign)), which starts the line.
 So, L 664 to L665 should look like:
 ```
 RewriteCond %{SERVER_PORT} 80
