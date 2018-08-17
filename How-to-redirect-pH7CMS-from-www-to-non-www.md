@@ -9,4 +9,4 @@ To redirect automatically your website from the "www" to "non-www", please uncom
 
 Done! 😊
 
-P.S. If you have any issues, please ask your web hosting company, or see if there is an option for doing it in your web hosting control panel.
+P.S. If you have any issues, please ask your web hosting company, or see if there is an option for doing it in your web hosting control panel (such as cPanel or Plesk).
