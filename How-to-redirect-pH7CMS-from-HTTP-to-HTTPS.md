@@ -1,4 +1,4 @@
-1. To redirect your website automatically to https, please uncomment these tow lines https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/8c5b675d22e4a4abe8cf3583abd206e38a31db3a/.htaccess#L664-L665
+1. To redirect your website automatically to https, please uncomment these tow lines [.htaccess#L664-L665](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/8c5b675d22e4a4abe8cf3583abd206e38a31db3a/.htaccess#L664-L665)
     
     NOTE: Uncomment means to remove the hash `#` ([number sign](https://en.wikipedia.org/wiki/Number_sign)), which starts the line.
     So, L 664 to L665 should look like:
