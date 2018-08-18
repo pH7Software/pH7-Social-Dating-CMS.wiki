@@ -9,6 +9,6 @@ So, you may be interested to visit the two other wiki sources:
 
 ---
 
-#### Psst! Don't forget to *Star* the project 🌟!
+#### Psst! Don't forget to *[Star](https://github.com/pH7Software/pH7-Social-Dating-CMS)* the project 🌟!
 
 ![Star pH7 Social Dating CMS project!](https://user-images.githubusercontent.com/1325411/34179496-6ddd8e1a-e50b-11e7-9ce9-119d3f9d2aed.png)
