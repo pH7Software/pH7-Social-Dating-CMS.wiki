@@ -1,5 +1,3 @@
-Hey there!
-
 Welcome to the Github wiki for **[pH7 Social Dating CMS](http://ph7cms.com)**.
 Right now, this wiki contains only some useful tips, etc. for developers. 
 
