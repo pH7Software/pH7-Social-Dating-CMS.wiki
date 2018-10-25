@@ -13,4 +13,4 @@ So, you may be interested to visit the two other wiki sources:
 
 ![Star pH7 Social Dating CMS project!](https://user-images.githubusercontent.com/1325411/34179496-6ddd8e1a-e50b-11e7-9ce9-119d3f9d2aed.png)
 
-More info about GitHub Star -> https://help.github.com/articles/about-stars/
+More info about GitHub Stars -> https://help.github.com/articles/about-stars/
