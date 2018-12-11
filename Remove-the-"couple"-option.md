@@ -22,4 +22,5 @@ https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/89a8b5fbfb769fcf5fa849
 
 https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/89a8b5fbfb769fcf5fa8493e9b7b3b6657436fab/_protected/app/system/core/forms/SearchUserCoreForm.php#L120
 
-Next time (in order to keep the thread cleaned), please create a new issue, since it is a different problem than the initial one.
+
+Note: These explanations are from my initial post here: https://github.com/pH7Software/pH7-Social-Dating-CMS/issues/382#issuecomment-446084957
