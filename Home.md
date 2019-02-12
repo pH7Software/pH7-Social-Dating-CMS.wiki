@@ -5,7 +5,7 @@ So, you may be interested to visit the two other wiki sources:
 
   1. [pH7CMS Doc](http://ph7cms.com/doc/)
   2. [pH7CMS Blog](http://ph7cms.com/blog) if you dig well into it, you will find several tutorials and helpful posts.
-  3. If you have a question or a problem, [open a new issue](https://github.com/pH7Software/pH7-Social-Dating-CMS/issues/new)
+  3. If you have a question or a problem, [open a new issue](https://github.com/pH7Software/pH7-Social-Dating-CMS/issues/new).
 
 ---
 
