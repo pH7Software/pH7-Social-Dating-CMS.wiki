@@ -9,6 +9,8 @@ Here's you can do :
 * Transmit logs of your system as it give us some debug information.
 * Try to upgrade to the latest version. What you experience may have gotten fixed in the last version released.
 * Don't think that because it does not work out of the box it is a proof that we have a problem with the software.
+* Don't write many problems in one issue.
+* Don't open too many issues at the same time.
 * We support pH7CMS, we are not the technical support for the full stack of application (Apache, Unix, MySQL, PHP, etc).
 * We can give some quick tip about the whereabout of a specific UI item. But it's not upon us to explain some developers practice you should already know.
 * By nature CMS software require some computer knowledge to maintain and install. Be aware of this in the context of you request.
