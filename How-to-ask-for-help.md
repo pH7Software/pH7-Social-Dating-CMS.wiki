@@ -3,7 +3,7 @@ All support is provided on a volunteer basis.
 So please be cooperative and help us to help you.
 Here's you can do :
 * Search if someone already had the same problem as you. If so, there's much chance that you already have the answer to your question / issue.
-* Look up in the documentation. [Documentation](https://ph7cms.com/doc/) aka RTFM
+* Look up in the documentation. [Documentation](https://ph7cms.com/doc/) (aka **RTFM**)
 * Be as descriptive as possible. There's many different configuration possible and those will influence the use of the CMS. So give OS, Web Server version and type, PHP version, hosting provider, pH7CMS version.
 * Give us a list of what you did before asking for help. It gives us a chance to evaluate your technical skills and adapt our answer.
 * Try to upgrade to the latest version. What you experience may have gotten fixed in the last version released.
