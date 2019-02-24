@@ -15,3 +15,9 @@ Here's you can do :
 * We can give some quick tip about the whereabout of a specific UI item. But it's not upon us to explain some developers practice you should already know.
 * By nature CMS software require some computer knowledge to maintain and install. Be aware of this in the context of you request.
 * Give us a star as sign of support.
+
+You can make a screen recording of what you are reporting to us using CamStudio. It can be downloaded in a  portable version (no installation needed) at [CamStudio](https://portableapps.com/apps/utilities/camstudio_portable).
+
+On Windows you can also use the **printscreen** key and paste the result into paint then save the file.
+
+On Linux there's other equivalent software available.
