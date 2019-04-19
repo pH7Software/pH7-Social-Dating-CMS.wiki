@@ -1,4 +1,4 @@
-To redirect automatically your website from the "www" to "non-www", please uncomment these tow lines [.htaccess#L660-L661](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/8c5b675d22e4a4abe8cf3583abd206e38a31db3a/.htaccess#L660-L661)
+To redirect automatically your website from the "www" to "non-www", please uncomment these two(2) lines [.htaccess#L660-L661](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/8c5b675d22e4a4abe8cf3583abd206e38a31db3a/.htaccess#L660-L661)
     
     NOTE: Uncomment means to remove the hash `#` ([number sign](https://en.wikipedia.org/wiki/Number_sign)), which starts the line.
     So, line L660 to line 661 should look like:
