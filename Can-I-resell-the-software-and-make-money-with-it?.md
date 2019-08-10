@@ -8,5 +8,5 @@ You will have to resell it under the same license. However, it doesn't stop you 
 
 You can even build a Dating Software as a Service powered by pH7Builder.
 
-Finally, **I would really appreciate if you could contribute to the project and help the software development by opening GitHub Pull Requests with bug fixes, feature requests, etc.**
+Finally, I would really appreciate if you could contribute to the project and help the software development by opening GitHub Pull Requests with bug fixes, feature requests, etc. 😍
 
