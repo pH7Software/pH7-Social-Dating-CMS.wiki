@@ -1,1 +1,1 @@
-You can update the content of the **logout page** by editing [_protected/app/system/modules/user/views/base/tpl/main/soon.tpl](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/user/views/base/tpl/main/soon.tpl)
+You can update the content of the **logout page** by editing [https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/user/views/base/tpl/main/soon.tpl](_protected/app/system/modules/user/views/base/tpl/main/soon.tpl)
