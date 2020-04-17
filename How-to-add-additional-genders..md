@@ -12,9 +12,9 @@ mysql -u <DB_USER> -p
 
 use <DB_NAME>;
 
-ALTER TABLE `<DB_PREFIX>_members` CHANGE `sex` `sex` ENUM('male','female','couple','transsexual','female couple','male couple','transsexual couple') CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'female';
+ALTER TABLE `<DB_PREFIX>_members` CHANGE `sex` `sex` ENUM('male','female','couple','transsexual','female_couple','male_couple','transsexual_couple') CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'female';
 
-ALTER TABLE `<DB_PREFIX>_members` CHANGE `matchSex` `matchSex` SET('male','female','couple','transsexual','female couple','male couple','transsexual couple') CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'male';
+ALTER TABLE `<DB_PREFIX>_members` CHANGE `matchSex` `matchSex` SET('male','female','couple','transsexual','female_couple','male_couple','transsexual_couple') CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci NOT NULL DEFAULT 'male';
 
 exit;
 
