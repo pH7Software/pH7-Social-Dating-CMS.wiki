@@ -6,7 +6,7 @@
 
 Using the cmd line run 
 ``` 
-mysql -u <DB_USER> - p
+mysql -u <DB_USER> -p
 
 <DB_PASSWORD>
 
