@@ -16,9 +16,9 @@ Here's you can do :
 * By nature CMS software require some computer knowledge to maintain and install. Be aware of this in the context of you request.
 * Give us a star as sign of support.
 
-You can make a screen recording of what you are reporting to us using CamStudio. It can be downloaded in a  portable version (no installation needed) at [CamStudio](https://portableapps.com/apps/utilities/camstudio_portable).
+You can make a screen recording of what you are reporting to us using CamStudio or Camtasia studio. It can be downloaded in a  portable version (no installation needed) at [CamStudio](https://portableapps.com/apps/utilities/camstudio_portable).
 
-On Mac, you can use Camtasia studio, or just with the default QuickTime Player software => [https://support.apple.com/en-us/HT208721](https://support.apple.com/en-us/HT208721)
+On Mac, you can use Screenflow, or just with the default QuickTime Player software => [https://support.apple.com/en-us/HT208721](https://support.apple.com/en-us/HT208721)
 
 On Windows you can also use the **printscreen** key and paste the result into paint then save the file.
 
