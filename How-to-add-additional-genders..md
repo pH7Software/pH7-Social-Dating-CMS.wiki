@@ -143,7 +143,7 @@ _protected/app/system/core/models/UserCoreModel.php
     _protected/app/system/core/forms/SearchUserCoreForm.php
 
 ````
- public static function quick($iWidth = null, $bSetDefVals = true)
+public static function quick($iWidth = null, $bSetDefVals = true)
     {
         if ($bSetDefVals) {
             self::setAttrVals();
@@ -245,6 +245,73 @@ _protected/app/system/core/models/UserCoreModel.php
                 self::$aMatchSexOption
             )
         );
+        $oForm->addElement(new \PFBC\Element\Age(self::$aAgeOption));
+        $oForm->addElement(new \PFBC\Element\Select(t('Country:'), SearchQueryCore::COUNTRY, Form::getCountryValues(), self::$aCountryOption));
+        $oForm->addElement(new \PFBC\Element\Textbox(t('City:'), SearchQueryCore::CITY, self::$aCityOption));
+        $oForm->addElement(new \PFBC\Element\Textbox(t('State/Province:'), SearchQueryCore::STATE, self::$aStateOption));
+        $oForm->addElement(new \PFBC\Element\Textbox(t('Postal Code:'), SearchQueryCore::ZIP_CODE, ['id' => 'str_zip_code']));
+        $oForm->addElement(new \PFBC\Element\Email(t('Email Address:'), SearchQueryCore::EMAIL));
+        $oForm->addElement(new \PFBC\Element\Checkbox('', SearchQueryCore::AVATAR, ['1' => '<span class="bold">' . t('Only with Avatar') . '</span>']));
+        $oForm->addElement(new \PFBC\Element\Checkbox('', SearchQueryCore::ONLINE, ['1' => '<span class="bold green2">' . t('Only Online') . '</span>']));
+        $oForm->addElement(
+            new \PFBC\Element\Select(
+                t('Browse By:'),
+                SearchQueryCore::ORDER,
+                [
+                    SearchCoreModel::LATEST => t('Latest Members'),
+                    SearchCoreModel::LAST_ACTIVITY => t('Last Activity'),
+                    SearchCoreModel::VIEWS => t('Most Popular'),
+                    SearchCoreModel::RATING => t('Top Rated'),
+                    SearchCoreModel::USERNAME => t('Username'),
+                    SearchCoreModel::FIRST_NAME => t('First Name'),
+                    SearchCoreModel::LAST_NAME => t('Last Name'),
+                    SearchCoreModel::EMAIL => t('Email')
+                ]
+            )
+        );
+        $oForm->addElement(
+            new \PFBC\Element\Select(
+                t('Direction:'),
+                SearchQueryCore::SORT,
+                [
+                    SearchCoreModel::DESC => t('Descending'),
+                    SearchCoreModel::ASC => t('Ascending')
+                ]
+            )
+        );
+        $oForm->addElement(new \PFBC\Element\Button(t('Search'), 'submit', ['icon' => 'search'])));
+        $oForm->addElement(new \PFBC\Element\HTMLExternal('<script src="' . PH7_URL_STATIC . PH7_JS . 'geo/autocompleteCity.js"></script>'));
+        $oForm->render();
+    }
+
+    /**
+     * If a user is logged, get the relative 'user_sex' and 'match_sex' for better and more intuitive search.
+     *
+     * @param UserCoreModel $oUserModel
+     * @param Session $oSession
+     *
+     * @return array The 'user_sex' and 'match_sex'
+     */
+    protected static function getGenderVals(UserCoreModel $oUserModel, Session $oSession)
+    {
+        $sUserSex = GenderTypeUserCore::MALE;
+        $aMatchSex = [
+            GenderTypeUserCore::MALE,
+            GenderTypeUserCore::FEMALE,
+            GenderTypeUserCore::COUPLE,
+            GenderTypeUserCore::TRANSSEXUAL => '👨 ' . t('Transsexual'),
+            GenderTypeUserCore::FEMALECOUPLE => '💑 ' . t('Female Couple'),
+            GenderTypeUserCore::MALECOUPLE => '💑 ' . t('Male Couple'),
+            GenderTypeUserCore::TRANSSEXUALCOUPLE => '💑 ' . t('Transsexual Couple')
+        ];
+
+        if (UserCore::auth()) {
+            $sUserSex = $oUserModel->getSex($oSession->get('member_id'));
+            $aMatchSex = Form::getVal($oUserModel->getMatchSex($oSession->get('member_id')));
+        }
+
+        return ['user_sex' => $sUserSex, 'match_sex' => $aMatchSex];
+    }
 ````
 **6. Upload Icons**
 
