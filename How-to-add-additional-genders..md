@@ -25,7 +25,7 @@ exit;
     _protected/app/system/core/classes/GenderTypeUserCore.php
 
 ````
-const CONSIDER_COUPLE_GENDER = true;
+    const CONSIDER_COUPLE_GENDER = true;
     const IGNORE_COUPLE_GENDER = false;
 
     const FEMALE = 'female';
@@ -299,10 +299,10 @@ public static function quick($iWidth = null, $bSetDefVals = true)
             GenderTypeUserCore::MALE,
             GenderTypeUserCore::FEMALE,
             GenderTypeUserCore::COUPLE,
-            GenderTypeUserCore::TRANSSEXUAL => '👨 ' . t('Transsexual'),
-            GenderTypeUserCore::FEMALECOUPLE => '💑 ' . t('Female Couple'),
-            GenderTypeUserCore::MALECOUPLE => '💑 ' . t('Male Couple'),
-            GenderTypeUserCore::TRANSSEXUALCOUPLE => '💑 ' . t('Transsexual Couple')
+            GenderTypeUserCore::TRANSSEXUAL,
+            GenderTypeUserCore::FEMALECOUPLE,
+            GenderTypeUserCore::MALECOUPLE,
+            GenderTypeUserCore::TRANSSEXUALCOUPLE
         ];
 
         if (UserCore::auth()) {
