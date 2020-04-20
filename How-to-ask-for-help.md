@@ -14,6 +14,7 @@ Here's you can do :
 * We support pH7CMS, we are not the technical support for the full stack of application (Apache, Unix, MySQL, PHP, etc).
 * We can give some quick tips about the whereabout of a specific UI item. But it's not upon us to explain some developers practice you should already know.
 * By nature CMS software require some computer knowledge to maintain and install. Be aware of this in the context of your request.
+* If you question is specific to this software then you are at the right place. Other case you'd be better going off to the related website (Apache / Linux distribution / Nginx / Php / etc).
 * ⭐️ Give us a GitHub 'Star' as a sign of support.
 
 You can make a screen recording of what you are reporting to us using CamStudio or Camtasia studio. It can be downloaded in a  portable version (no installation needed) at [CamStudio](https://portableapps.com/apps/utilities/camstudio_portable).
