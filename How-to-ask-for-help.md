@@ -24,3 +24,7 @@ On Mac, you can use ScreenFlow, or just with the default QuickTime Player softwa
 On Windows you can also use the **printscreen** key and paste the result into paint, then save the file or press the Windows key then s to use the snipping tool. 
 
 On Linux an application called "Take Screenshot" is included in most distributions and located under the Applications menu under Accessories..
+
+The more information you give the more likely you are of getting accurate helpful advice to help **you** solve **your** problem. A simple screenshot can provide us an image that says a thousand words. 
+
+If you are asked for more information try to provide it for us. 
