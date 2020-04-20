@@ -1,7 +1,7 @@
 pH7CMS was written mostly (99.9%) by Pierre-Henri Soria.
 All support is provided on a volunteer basis.
 So please be cooperative and help us to help you.
-Here's you can do :
+Here's what you can do :
 * Search if someone already had the same problem as you. If so, there's a good chance you already have access to the answer of your question / issue.
 * Look up in the documentation. [Documentation](https://ph7cms.com/doc/) (aka **RTFM**)
 * Be as descriptive as possible. There's many different configurations possible and those will influence the use of the CMS. So give OS, Web Server version and type, PHP version, hosting provider, pH7CMS version.
