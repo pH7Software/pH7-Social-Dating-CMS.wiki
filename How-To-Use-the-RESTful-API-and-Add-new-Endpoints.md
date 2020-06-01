@@ -4,7 +4,7 @@
 
 * If you need to use the API with Java, Swift, Objective-C, please have a look to the [PHP class](https://github.com/pH7Software/pH7CMS-HTTP-REST-Push-Data/blob/master/PH7CMS.class.php) to know how it works and adapt it to another language.
 
-* For security reason, to use the API for your website, you need an API key. It can be found in *~/_protected/app/configs/config.ini* file (`[ph7cms.api]` `private_key`) once you finished the installation of pH7CMS.
+* For security reasons, to use the API for your website, you need an API key. It can be found in *~/_protected/app/configs/config.ini* file (`[ph7cms.api]` `private_key`) once you finished the installation of pH7CMS.
 
 
 
@@ -13,7 +13,7 @@
 
 ## Add new Endpoints
 
-* You can add new endpoints in by adding new methods into the [User Controller](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/api/controllers/UserController.php) of the "api" module.
+* You can add new endpoints by adding new methods into the [User Controller](https://github.com/pH7Software/pH7-Social-Dating-CMS/blob/master/_protected/app/system/modules/api/controllers/UserController.php) of the "api" module.
 
 
 ## How to Call an API endpoint
