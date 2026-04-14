@@ -1,5 +1,7 @@
 pH7Builder was written mostly (99.9%) by Pierre-Henri Soria.
+
 All support is provided on a volunteer basis.
+
 So please be cooperative and help us to help you.
 Here's what you can do :
 * Search if someone already had the same problem as you. If so, there's a good chance you already have access to the answer of your question / issue.
