@@ -1,4 +1,4 @@
-*From pH7Builder v14.0.0 to v15.1.0, the "https://ph7cms.com" website is automatically added to the generated fake profiles as a dummy (sample) data.*
+*From pH7Builder v14.0.0 to v15.1.0, the "https://ph7builder.com" website is automatically added to the generated fake profiles as a dummy (sample) data.*
 
 **If you wish to get rid of it,**
 * You can edit the generated profiles easily (from Admin -> User/Admin -> Users -> Browse) and change/remove the website on the generated profiles
