@@ -7,7 +7,7 @@
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
     ```
 
-2. Go to your admin panel and [clear all caches](https://ph7cms.com/doc/en/how-to-clear-caches) (Admin -> Tool -> Caches -> Caches Manager). To make sure all assets are OK with the new URL.
+2. Go to your admin panel and [clear all caches](https://ph7builder.com/doc/en/how-to-clear-caches) (Admin -> Tool -> Caches -> Caches Manager). To make sure all assets are OK with the new URL.
 
 
 P.S. If you have any issues, please ask your web hosting company, or see if there is an option for doing it in your web hosting control panel (such as cPanel or Plesk).
