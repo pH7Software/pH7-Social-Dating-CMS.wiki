@@ -1,4 +1,4 @@
-pH7Builder was written mostly (99.9%) by Pierre-Henri Soria.
+pH7Builder was written mostly (99.9%) by [Pierre-Henri Soria](https://pierrehenry.dev).
 
 All support is provided on a volunteer basis.
 
